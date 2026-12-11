@@ -237,6 +237,3 @@ Feedstock Maintainers
 * [@jdblischak](https://github.com/jdblischak/)
 * [@munechika-koyo](https://github.com/munechika-koyo/)
 
-
-<!-- dummy commit to enable rerendering -->
-

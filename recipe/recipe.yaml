@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.6.0"
+  version: "1.6.1"
 
 package:
   name: capnproto
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/capnproto/capnproto/archive/v${{ version }}.tar.gz
-  sha256: 0d2e4bea0a07566cc610530ec361662d1d0ff6be99e9de8adcf9d48a3c96e3db
+  sha256: b293b30426b0cb7cf528a24c118ba484aaf9fbed887b723aded02ce4f369bfa2
   patches:
     # MSVC miscompiles async.c++ file when /O2 is given
     - fix-msvc.diff
